@@ -16,6 +16,10 @@ const contact = {
     {
       label: "BlueSky",
       url: "https://bsky.app/profile/mayflymadz.bsky.social",
+    },
+    {
+      label: "SoundCloud",
+      url: "https://soundcloud.com/mayflymadz-687930793?utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing",
     }
 
   ]
